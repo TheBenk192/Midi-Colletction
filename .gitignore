@@ -1,0 +1,11 @@
+# OS / editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Jangan ikutkan cache / env / dependensi jika suatu saat folder proyek disalin ke sini
+__pycache__/
+.pytest_cache/
+.venv/
+node_modules/
+*.pyc
